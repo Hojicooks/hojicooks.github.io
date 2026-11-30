@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://hojicooks.github.io/la-planque/</loc></url>
   <url><loc>https://hojicooks.github.io/la-planque/fiches/</loc></url>
-  <url><loc>https://hojicooks.github.io/la-planque/astuces/actu-bug-jason-bloque/</loc><lastmod>2026-11-28</lastmod></url>
+  <url><loc>https://hojicooks.github.io/la-planque/astuces/actu-maj-1003/</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://hojicooks.github.io/la-planque/astuces/bases-codes-triche/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://hojicooks.github.io/la-planque/astuces/police-visage/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://hojicooks.github.io/la-planque/astuces/actu-maj-1002002/</loc><lastmod>2026-11-23</lastmod></url>
@@ -21,6 +21,9 @@
   <url><loc>https://hojicooks.github.io/la-planque/astuces/vehicules-essence/</loc><lastmod>2026-11-17</lastmod></url>
   <url><loc>https://hojicooks.github.io/la-planque/astuces/actu-arnaques-pc/</loc><lastmod>2026-11-15</lastmod></url>
   <url><loc>https://hojicooks.github.io/la-planque/astuces/bases-edition/</loc><lastmod>2026-11-13</lastmod></url>
+  <url><loc>https://hojicooks.github.io/la-planque/astuces/rumeur-lucia-rupture/</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://hojicooks.github.io/la-planque/astuces/bases-ultime-chapitres/</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://hojicooks.github.io/la-planque/astuces/combat-distraire/</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://hojicooks.github.io/la-planque/astuces/meteo-bloquee-soleil-ps5/</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://hojicooks.github.io/la-planque/astuces/sniper-gratuit-key-lento/</loc><lastmod>2026-11-29</lastmod></url>
   <url><loc>https://hojicooks.github.io/la-planque/astuces/oeuf-bunker-president/</loc><lastmod>2026-11-29</lastmod></url>
@@ -50,12 +53,10 @@
   <url><loc>https://hojicooks.github.io/la-planque/astuces/actu-disque/</loc><lastmod>2026-11-24</lastmod></url>
   <url><loc>https://hojicooks.github.io/la-planque/astuces/chien-jet-ski/</loc><lastmod>2026-11-24</lastmod></url>
   <url><loc>https://hojicooks.github.io/la-planque/astuces/oeuf-tour-radio/</loc><lastmod>2026-11-24</lastmod></url>
-  <url><loc>https://hojicooks.github.io/la-planque/astuces/combat-distraire/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://hojicooks.github.io/la-planque/astuces/vehicules-outils/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://hojicooks.github.io/la-planque/astuces/actu-plantages-sauvegardes/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://hojicooks.github.io/la-planque/astuces/armes-legendaires-permit-keys/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://hojicooks.github.io/la-planque/astuces/rumeur-arrestation-armes/</loc><lastmod>2026-11-23</lastmod></url>
-  <url><loc>https://hojicooks.github.io/la-planque/astuces/rumeur-lucia-rupture/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://hojicooks.github.io/la-planque/astuces/vehicules-retourner-pousser/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://hojicooks.github.io/la-planque/astuces/rumeur-styles-combat/</loc><lastmod>2026-11-22</lastmod></url>
   <url><loc>https://hojicooks.github.io/la-planque/astuces/actu-boite-sans-code/</loc><lastmod>2026-11-21</lastmod></url>
@@ -83,7 +84,6 @@
   <url><loc>https://hojicooks.github.io/la-planque/astuces/divers-radio/</loc><lastmod>2026-11-17</lastmod></url>
   <url><loc>https://hojicooks.github.io/la-planque/astuces/actu-game-awards/</loc><lastmod>2026-11-17</lastmod></url>
   <url><loc>https://hojicooks.github.io/la-planque/astuces/actu-maj-1002/</loc><lastmod>2026-11-17</lastmod></url>
-  <url><loc>https://hojicooks.github.io/la-planque/astuces/bases-ultime-chapitres/</loc><lastmod>2026-11-17</lastmod></url>
   <url><loc>https://hojicooks.github.io/la-planque/astuces/bases-progression-vols/</loc><lastmod>2026-11-14</lastmod></url>
   <url><loc>https://hojicooks.github.io/la-planque/astuces/divers-macca-friends/</loc><lastmod>2026-11-14</lastmod></url>
   <url><loc>https://hojicooks.github.io/la-planque/astuces/bases-changer-perso/</loc><lastmod>2026-11-13</lastmod></url>
@@ -190,10 +190,10 @@
   <url><loc>https://hojicooks.github.io/la-planque/faune/macaque-rhesus/</loc><lastmod>2026-11-13</lastmod></url>
   <url><loc>https://hojicooks.github.io/la-planque/faune/</loc></url>
   <url><loc>https://hojicooks.github.io/la-planque/lieux/garage-shore-court/</loc><lastmod>2026-11-13</lastmod></url>
+  <url><loc>https://hojicooks.github.io/la-planque/lieux/wyman-salvage/</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://hojicooks.github.io/la-planque/lieux/base-mile-zero/</loc><lastmod>2026-11-29</lastmod></url>
   <url><loc>https://hojicooks.github.io/la-planque/lieux/hanks-waffles/</loc><lastmod>2026-11-29</lastmod></url>
   <url><loc>https://hojicooks.github.io/la-planque/lieux/marina-washington-beach/</loc><lastmod>2026-11-26</lastmod></url>
-  <url><loc>https://hojicooks.github.io/la-planque/lieux/wyman-salvage/</loc><lastmod>2026-11-24</lastmod></url>
   <url><loc>https://hojicooks.github.io/la-planque/lieux/gellhorn-raceway/</loc><lastmod>2026-11-24</lastmod></url>
   <url><loc>https://hojicooks.github.io/la-planque/lieux/thrillbilly-mud-club/</loc><lastmod>2026-11-24</lastmod></url>
   <url><loc>https://hojicooks.github.io/la-planque/lieux/trinity-apartments-dexter/</loc><lastmod>2026-11-22</lastmod></url>
@@ -222,7 +222,7 @@
   <url><loc>https://hojicooks.github.io/la-planque/lieux/ptt-entrepot/</loc><lastmod>2026-11-13</lastmod></url>
   <url><loc>https://hojicooks.github.io/la-planque/lieux/rideout-customs/</loc><lastmod>2026-11-13</lastmod></url>
   <url><loc>https://hojicooks.github.io/la-planque/lieux/</loc></url>
-  <url><loc>https://hojicooks.github.io/la-planque/lexique/buckme/</loc><lastmod>2026-11-19</lastmod></url>
+  <url><loc>https://hojicooks.github.io/la-planque/lexique/buckme/</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://hojicooks.github.io/la-planque/lexique/editions/</loc><lastmod>2026-11-19</lastmod></url>
   <url><loc>https://hojicooks.github.io/la-planque/lexique/waink/</loc><lastmod>2026-11-19</lastmod></url>
   <url><loc>https://hojicooks.github.io/la-planque/lexique/niveau-recherche/</loc><lastmod>2026-11-17</lastmod></url>
@@ -261,6 +261,7 @@
   <url><loc>https://hojicooks.github.io/la-planque/100-pourcent/histoire/</loc><lastmod>2026-11-19</lastmod></url>
   <url><loc>https://hojicooks.github.io/la-planque/100-pourcent/cartes/</loc><lastmod>2026-11-19</lastmod></url>
   <url><loc>https://hojicooks.github.io/la-planque/100-pourcent/lieux-waink/</loc><lastmod>2026-11-19</lastmod></url>
+  <url><loc>https://hojicooks.github.io/la-planque/100-pourcent/cascades/</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://hojicooks.github.io/la-planque/100-pourcent/playlists/</loc><lastmod>2026-11-24</lastmod></url>
   <url><loc>https://hojicooks.github.io/la-planque/100-pourcent/courses/</loc><lastmod>2026-11-24</lastmod></url>
   <url><loc>https://hojicooks.github.io/la-planque/100-pourcent/armes-tenues/</loc><lastmod>2026-11-22</lastmod></url>
@@ -280,7 +281,6 @@
   <url><loc>https://hojicooks.github.io/la-planque/100-pourcent/revente-butin/</loc><lastmod>2026-11-21</lastmod></url>
   <url><loc>https://hojicooks.github.io/la-planque/100-pourcent/stands-tir/</loc><lastmod>2026-11-19</lastmod></url>
   <url><loc>https://hojicooks.github.io/la-planque/100-pourcent/drones-top-fun/</loc><lastmod>2026-11-19</lastmod></url>
-  <url><loc>https://hojicooks.github.io/la-planque/100-pourcent/cascades/</loc><lastmod>2026-11-19</lastmod></url>
   <url><loc>https://hojicooks.github.io/la-planque/100-pourcent/defis/</loc><lastmod>2026-11-19</lastmod></url>
   <url><loc>https://hojicooks.github.io/la-planque/100-pourcent/arcade/</loc><lastmod>2026-11-19</lastmod></url>
   <url><loc>https://hojicooks.github.io/la-planque/100-pourcent/peche-cal/</loc><lastmod>2026-11-19</lastmod></url>
